@@ -107,7 +107,7 @@ shared:
         - and:
             - "check-success=test/bats"
             - "check-success=test/terratest"
-            - -status-failure~=^(terratest|terraform)$
+            - -check-failure~=^(terratest|terraform)$
 
   # CODEOWNERS check did not run or is not passing
   require_codeowners_checks_are_passing: &require_codeowners_checks_are_passing
